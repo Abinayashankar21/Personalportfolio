@@ -1,0 +1,51 @@
+.contact {
+  background-color: #f5f9ff;
+  padding: 80px 20px;
+}
+
+.contact-container {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.contact-container h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #003366;
+  position: relative;
+  display: inline-block;
+}
+
+.contact-container h2::after {
+  content: '';
+  position: absolute;
+  width: 50%;
+  height: 3px;
+  background-color: #00539C;
+  left: 25%;
+  bottom: -8px;
+}
+
+.contact-container p {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.contact-details {
+  margin-top: 20px;
+  text-align: left;
+  display: inline-block;
+}
+
+.contact-details a {
+  color: #00539C;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-details a:hover {
+  text-decoration: underline;
+  color: #003366;
+}
